@@ -1,9 +1,16 @@
-﻿name: CI & Invariant Verification
+name: CI & Invariant Verification
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify Gate Invariants
-        run: echo 'Verifying qmoosa-zk-recursive-protocol invariants...'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify exact contract-to-model source binding
+        run: python scripts/check_contract_binding.py
