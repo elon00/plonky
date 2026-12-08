@@ -1,0 +1,17 @@
+{
+  "production_ready": false,
+  "model_scope": "Abstract registry and ownership specification; manually mapped, not Solidity/EVM translation proof",
+  "contract_blob_sha": "92bb58f426d25705bd79c047cd645b111cba58b3",
+  "shared_validation_head": "70bf69eaeec8554009f46c577f194bc4dadedff1",
+  "shared_lean_ci": "https://github.com/elon00/entropy/actions/runs/47768808307",
+  "shared_runtime_ci": "https://github.com/elon00/entropy/actions/runs/47768808407",
+  "theorems": 19,
+  "namespace_declarations_audited": 140,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "fresh_kernel_replay": "executed successfully on shared model",
+  "repository_ci": "PENDING_ON_NEW_HEAD"
+}
